@@ -1,0 +1,9 @@
+YOLO11n - No Augmentation
+Validation images: 1231
+Defect instances: 2416
+
+Precision: 0.726
+Recall: 0.643
+mAP50: 0.688
+mAP50-95: 0.395
+Inference time: 4.8 ms/image
