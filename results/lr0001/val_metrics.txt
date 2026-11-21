@@ -1,0 +1,6 @@
+Command 'yolo' not found, did you mean:
+  command 'folo' from snap folo (1.17.0)
+  command 'yoyo' from deb yoyo (9.0.0+dfsg1-3)
+  command 'solo' from deb solo1-cli (0.1.1-6build1)
+  command 'rolo' from deb rolo (020-2)
+See 'snap info <snapname>' for additional versions.
